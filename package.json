@@ -93,7 +93,7 @@
     "delivery:paid-launch": "python scripts/delivery_pipeline.py --paid-launch --output build/delivery-verdict.json"
   },
   "devDependencies": {
-    "@modelcontextprotocol/conformance": "0.1.16"
+    "@modelcontextprotocol/conformance": "0.2.0"
   },
   "engines": {
     "node": ">=22"
